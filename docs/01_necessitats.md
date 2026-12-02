@@ -7,13 +7,19 @@
 | Desigualtat i pobresa | Socio-ambiental | Persones, Empreses i Comerços | Turisme i | [Link]([https://www.larazon.es/cataluna/sigue-polemica-buses-interurbanos-barcelona-resuelve-problema_2026050569f99d102f817e65817a9b65.html](https://www.lavanguardia.com/local/catalunya/20260205/11458375/riesgo-pobreza-sube-alcanza-mas-36-menores-16-anos-catalunya.html)) |
 
 1. Quines necessitats considereu més urgents? Per què?
+Les dues necessitats que considerem més urgents són la generació de residus i la mobilitat (Renfe). La generació de residus és important perquè afecta el medi ambient, la natura i la qualitat de vida de les persones. La mobilitat també és urgent perquè molta gent depèn de Renfe per anar a treballar, estudiar o desplaçar-se.
 
 2. Quines afecten un nombre més gran de persones?
+La mobilitat afecta un nombre més gran de persones, ja que pràcticament tota la població necessita algun tipus de transport per desplaçar-se. La generació de residus també afecta tothom, tant les persones com les empreses i la natura.
  
 3. Quines tenen una relació més directa amb una activitat econòmica?
+La generació de residus està relacionada directament amb el sector de residus, mentre que la mobilitat està relacionada amb el sector del transport. Totes dues tenen un impacte important en l'economia.
 
 4. Quines podrien empitjorar en el futur si no s’hi actua?
+Les dues podrien empitjorar si no es fa res. La generació de residus podria provocar més contaminació i perjudicar el medi ambient. En el cas de Renfe, el servei podria continuar empitjorant i afectar cada vegada més persones.
  
 5. Quines dues necessitats podrien convertir-se en el repte principal del  vostre projecte?
+La generació de residus i la mobilitat (Renfe), perquè són problemes que afecten moltes persones i que necessiten solucions per millorar la qualitat de vida i el medi ambient.
  
 6. Quina informació us falta per poder escollir entre aquestes dues  necessitats?
+Ens falta informació sobre la quantitat de residus que es generen i com es gestionen, i també dades sobre el funcionament de Renfe, com els retards, les cancel·lacions i el nombre de persones afectades. Això ens ajudaria a decidir quin problema necessita una solució més urgent.
