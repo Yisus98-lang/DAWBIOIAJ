@@ -1,3 +1,6 @@
+Part 1. Necessitats
+
+
 | Necessitat detectada | Tipus | Persones o col·lectius afectats | Activitat econòmica relacionada | Evidència |
 | :------------------: | :----:| :-----------------------------: | :-----------------------------: | :-------: |
 | Pèrdua de biodiversitat | Ambiental | Families, Comerços, Natura i Empreses | Agricultura i Turisme | [Link]([https://www.elperiodico.com/es/barcelona/20261012/barcelona-raval-limpieza-suciedad-quejas-135234154])|
