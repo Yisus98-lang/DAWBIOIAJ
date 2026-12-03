@@ -1,19 +1,8 @@
+Membre 2: [Alejandro Josue Marquez Holguin] — Fet 
+
 # Activitat 1.7. Indicadors i rendició de comptes
 
-**Mòdul:** 1708 - Sostenibilitat aplicada als sectors productius | **Grup:** DAWBIO1  
 **Repte:** Reduir els residus no reciclables i millorar la recollida selectiva als barris de L'Hospitalet de Llobregat.
-
----
-
-## 1. Membres participants i rols
-*(Ompliu amb els noms reals abans de pujar-lo a la carpeta `docs`)*
-
-* **[Nom Cognom 1]**: Definició d'accions i taula d'indicadors (Part 1).
-* **[Nom Cognom 2]**: Revisió crítica de qualitat, limitacions i privacitat (Part 1).
-* **[Nom Cognom 3]**: Model de comunicació de resultats (Part 2).
-* **[Nom Cognom 4]**: Anàlisi d'estàndards GRI, ESRS, ISO i bibliografia (Part 3).
-
----
 
 ## 2. Taula d'indicadors del projecte
 
