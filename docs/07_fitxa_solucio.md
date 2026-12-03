@@ -1,11 +1,5 @@
 # Activitat 1.8. Fitxa de la solució sostenible
 
-**Mòdul:** 1708 - Sostenibilitat aplicada als sectors productius | **Grup:** DAWBIO1  
-**Membres de l'equip:** Alejandro Josue Marquez Holguin, Jesús Atset Moreno, [Nom Membre 1]  
-**Repte:** Reduir els residus no reciclables i millorar la recollida selectiva als barris de L'Hospitalet de Llobregat.
-
----
-
 ## 1. Identificació del projecte
 
 * **Nom provisional de l'aplicació:** **L'H Recicla** (Web App progressiva / PWA).
