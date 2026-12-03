@@ -21,4 +21,5 @@ A L'Hospitalet de Llobregat hem identificat tres reptes clau que ens agradaria i
 
 * **Consum energètic i petjada de carboni als centres educatius:** Analitzar el consum elèctric i de climatització al nostre propi institut per dissenyar eines d'optimització, sensors IoT o campanyes de sensibilització basades en dades reals.
 
-Idea inicial MUNICIPI: HOSPITALET....
+## Link Presentació:
+https://canva.link/azchciitc1t5jlo
