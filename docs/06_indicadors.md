@@ -1,90 +1,70 @@
 # Activitat 1.7. Indicadors i rendició de comptes
 
-**Mòdul:** 1708 - Sostenibilitat aplicada als sectors productius  
-**Grup:** DAWBIO1  
-**Repte del projecte:** Reduir els residus no reciclables i millorar la recollida selectiva als barris de L'Hospitalet de Llobregat.  
+**Mòdul:** 1708 - Sostenibilitat aplicada als sectors productius | **Grup:** DAWBIO1  
+**Repte:** Reduir els residus no reciclables i millorar la recollida selectiva als barris de L'Hospitalet de Llobregat.
 
 ---
 
 ## 1. Membres participants i rols
+*(Ompliu amb els noms reals abans de pujar-lo a la carpeta `docs`)*
 
-*(Nota: Empleneu aquest apartat amb els vostres noms reals abans de pujar-lo al repositori)*
-
-* **[Nom Cognom 1]**: Coordinació de l'equip i definició de la taula d'indicadors (Part 1).
-* **[Nom Cognom 2]**: Revisió crítica de la qualitat i privacitat de les dades (Part 1).
-* **[Nom Cognom 3]**: Redacció del model d'informe de comunicació de resultats (Part 2).
-* **[Nom Cognom 4]**: Anàlisi dels estàndards de sostenibilitat i bibliografia (Part 3).
+* **[Nom Cognom 1]**: Definició d'accions i taula d'indicadors (Part 1).
+* **[Nom Cognom 2]**: Revisió crítica de qualitat, limitacions i privacitat (Part 1).
+* **[Nom Cognom 3]**: Model de comunicació de resultats (Part 2).
+* **[Nom Cognom 4]**: Anàlisi d'estàndards GRI, ESRS, ISO i bibliografia (Part 3).
 
 ---
 
 ## 2. Taula d'indicadors del projecte
 
-Hem seleccionat quatre accions concretes que abasten l'àmbit ciutadà, l'àmbit comercial de barri i el funcionament propi de l'aplicació web/mòbil que estem desenvolupant.
+Hem definit quatre accions que cobreixen l'àmbit personal, comercial, el funcionament de la nostra aplicació i l'impacte global al barri.
 
-| Acció | Indicador | Què mesura? | Unitat o forma de registre | Situació inicial | Valor objectiu i termini | Font de dades | Periodicitat |
+| Acció | Indicador | Què mesura? | Unitat / Registre | Situació inicial | Valor objectiu i termini | Font de dades | Periodicitat |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. (Àmbit personal)** Ús d'envasos reutilitzables i bosses de roba per part del veïnat en compres diàries als mercats municipals (ex. Mercat de Collblanc o de la Florida). | Nombre d'evitacions d'envasos d'un sol ús registrades pels usuaris mitjançant escaneig de codi QR als comerços adherits. | La reducció real de plàstics i embolcalls d'un sol ús en les compres quotidianes del barri. | Nombre d'envasos evitats per setmana. | Pendent de mesurar. S'obtindrà durant les dues primeres setmanes de la prova pilot amb el registre base sense incentius. | Augmentar en un 25% l'ús d'envasos propis després de 3 mesos de prova pilot. | Registre anònim d'escanejos de QR a través de la nostra aplicació. | Setmanal |
-| **2. (Àmbit professional/organització)** Separació en origen i lliurament correcte de la fracció orgànica i cartró per part dels petits comerços i bars del barri. | Percentatge de comerços adherits que compleixen els horaris i la separació correcta segons el control municipal o d'entitats de barri. | La millora de la qualitat de la recollida selectiva en el sector comercial, evitant impropis al contenidor gris (resta). | Percentatge (%) de comerços amb bones pràctiques sobre el total de participants. | Pendent de mesurar. Es farà una observació directa inicial abans d'implantar l'avís d'horaris de l'app. | Assolir un 80% de compliment correcte entre els comerços participants en un termini de 4 mesos. | Observació directa amb full de registre i dades obertes de recollida de l'Ajuntament de L'Hospitalet. | Mensual |
-| **3. (Àmbit aplicació)** Consulta de l'assistent de reciclatge (cercador de dubtes i mapa de deixalleries mòbils) dins de l'aplicació. | Nombre de consultes resoltes al cercador de residus i avisos de deixalleria mòbil consultats pels usuaris. | L'abast i la utilitat pràctica de l'eina digital per evitar que residus dubtosos acabin al contenidor de rebuig. | Nombre de consultes totals per mes. | Pendent de mesurar (0 consultes abans del llançament). El valor base es fixarà al finalitzar el primer mes d'ús. | Arribar a 500 consultes mensuals actives als barris de prova als 3 mesos del llançament. | Logs d'activitat interna del servidor de l'aplicació (sense vincular a IP ni usuari). | Mensual |
-| **4. (Impacte global de barri)** Reducció de la fracció resta (contenidor gris) a les illes de contenidors de la zona pilot de L'Hospitalet. | Volum de tones de fracció resta recollides als sectors on s'aplica el projecte respecte al total de residus. | L'impacte ambiental directe sobre el repte: menys residus no reciclables enviats a tractament finalista. | Tones de fracció resta per mes (o kg per habitant/mes). | Pendent de mesurar. Es demanaran les dades històriques dels últims 6 mesos al portal de dades obertes municipal. | Reduir un 10% la fracció resta en comparació amb el mateix trimestre de l'any anterior. | Dades públiques del servei de neteja i recollida de residus de L'Hospitalet / AMB. | Trimestral (en finalitzar la prova pilot) |
+| **1. (Personal)** Ús d'envasos reutilitzables i bosses de roba per part del veïnat als mercats de barri (ex. Collblanc o la Florida). | Envasos d'un sol ús evitats mitjançant escaneig de codi QR als comerços adherits. | La reducció real de plàstics i embolcalls d'un sol ús en les compres diàries. | Nombre d'envasos evitats per setmana. | Pendent de mesurar (es registrarà les 2 primeres setmanes sense incentius). | Augmentar un 25% l'ús d'envasos propis als 3 mesos de prova pilot. | Logs anònims d'escaneig de QR a la nostra app. | Setmanal |
+| **2. (Professional)** Separació en origen (orgànica i cartró) i compliment d'horaris per part dels petits comerços i bars. | Percentatge de comerços adherits que separen bé i respecten els horaris de recollida. | La millora de la recollida selectiva comercial per evitar impropis al contenidor gris. | % de comerços amb bones pràctiques sobre el total participant. | Pendent de mesurar (observació directa prèvia a l'activació d'alertes a l'app). | Assolir un 80% de compliment correcte als 4 mesos. | Observació directa amb full de control i dades obertes municipals. | Mensual |
+| **3. (Aplicació)** Ús del cercador de dubtes de reciclatge i del mapa de deixalleries mòbils dins de l'app. | Nombre de consultes resoltes al cercador i avisos de deixalleria mòbil consultats. | La utilitat pràctica de l'app per evitar que residus dubtosos vagin al rebuig. | Nombre de consultes actives per mes. | Pendent de mesurar (0 abans del llançament; base fixada el 1r mes). | Arribar a 500 consultes mensuals als barris pilot als 3 mesos. | Registre intern (logs) del servidor de l'app (sense IP ni dades personals). | Mensual |
+| **4. (Impacte barri)** Reducció de la fracció resta (contenidor gris) a les illes de contenidors de la zona pilot. | Tones de fracció resta recollides als sectors on s'aplica el projecte. | L'impacte ambiental directe: menys residus no reciclables enviats a tractament. | Tones de fracció resta / mes (o kg/hab/mes). | Pendent de mesurar (es consultaran les dades històriques dels últims 6 mesos). | Reduir un 10% la fracció resta respecte al mateix trimestre de l'any anterior. | Portal de dades obertes de l'Ajuntament de L'Hospitalet / AMB. | Trimestral |
 
 ---
 
-## 3. Revisió crítica de la qualitat dels indicadors
+## 3. Revisió crítica dels indicadors
 
-Després d'analitzar la taula en grup, hem avaluat els punts següents per assegurar que les mètriques siguin realistes i ètiques:
-
-1. **Relació amb el repte i els ODS:** Sí, tots els indicadors ataquen directament el problema de L'Hospitalet: l'excés de residus a la fracció resta i els errors en la separació. Estan alineats principalment amb l'**ODS 11** (Ciutats i comunitats sostenibles, millorant la gestió de residus municipals) i l'**ODS 12** (Producció i consum responsables, fomentant la prevenció i la reutilització).
-2. **Privacitat i protecció de dades:** És totalment viable obtenir aquestes dades sense envair la privacitat del veïnat. Per als registres de l'aplicació (escanejos de QR i consultes al cercador), farem servir identificadors de sessió aleatoris i agregats per barri o codi postal, sense demanar el DNI, l'adreça exacta ni geolocalització en temps real.
-3. **Comprovació del canvi respecte a la situació inicial:** Els indicadors permeten veure l'evolució perquè comparem un punt de partida (dades històriques de l'AMB o les dues primeres setmanes de test sense campanya) amb els resultats posteriors. Això evita que donem xifres aïllades que no volen dir res.
-4. **Resultats importants no recollits (limitacions):** Els indicadors quantitatius ens diuen *quants* envasos s'estalvien o *quantes* tones baixen, però no mesuren la qualitat real del que hi ha dins dels contenidors (els "impropis", com per exemple plàstics barrejats amb l'orgànica). Tampoc no recullen la percepció ciutadana sobre si els contenidors del barri estan bruts o desbordats, fet que pot desmotivar la gent a reciclar encara que tinguin l'aplicació.
-5. **Honestedat en cas de no assolir els objectius:** Sí, podem explicar els resultats amb transparència. Com que hem definit un termini curt (3 mesos) i dependrem de factors externs —com la participació voluntària dels comerços o les campanyes pròpies de l'Ajuntament—, si no arribem al 10% de reducció de fracció resta, podrem argumentar quines barreres hem trobat (per exemple, manca de difusió al barri o dificultats tècniques dels comerciants en hores punta).
+1. **Relació amb el repte i els ODS:** Sí. Ataquen l'excés de rebuig i la mala separació a L'Hospitalet, alineant-se directament amb l'**ODS 11** (gestió de residus urbans) i l'**ODS 12** (prevenció i reutilització).
+2. **Privacitat de les dades:** Garanteixen l'anonimat. L'app farà servir ID de sessió aleatoris agregats per barri o codi postal, sense demanar nom, DNI ni ubicació GPS exacta.
+3. **Comparació amb la situació inicial:** Tots parteixen d'una línia base (dades històriques de l'AMB o setmanes inicials de test) per demostrar canvis reals i no donar xifres aïllades.
+4. **Limitacions (què no mesuren):** No mesuren la qualitat interna dels contenidors (percentatge d'impropis barrejats a l'orgànica o envasos) ni factors externs com l'estat de neteja dels carrers, que també condicionen l'hàbit de reciclar.
+5. **Honestedat si no s'assoleix l'objectiu:** Sí. Com que depenem de la participació voluntària en un termini curt (3 mesos), si no s'arriba als objectius s'explicaran les causes reals (ex. baixa adhesió comercial o manca de difusió) sense maquillar dades.
 
 ---
 
 ## 4. Model breu de comunicació dels resultats
 
-A continuació presentem la plantilla d'informe que publicarem un cop finalitzada la prova pilot de tres mesos als barris de L'Hospitalet:
-
-> ### Informe de seguiment trimestral: Projecte de Millora de la Recollida Selectiva a L'Hospitalet
-> 
-> **Què publiquem i amb quina freqüència?**  
-> Aquest informe es publicarà amb periodicitat **trimestral** (coincidint amb el tancament de cada fase pilot) i recollirà l'evolució de quatre indicadors clau: el nombre d'envasos d'un sol ús evitats als comerços, el grau de compliment de la separació en origen dels locals adherits, l'ús del cercador de dubtes de l'aplicació i l'evolució de la fracció resta al barri.
-> 
-> **A qui va dirigit?**  
-> Les dades es faran públiques de manera oberta i entenedora per a:
-> * Les persones usuàries de l'aplicació i el veïnat dels barris participants (mitjançant un apartat de transparència dins la mateixa app).
-> * Els comerços locals, mercats municipals i associacions de veïns col·laboradores.
-> * L'Ajuntament de L'Hospitalet de Llobregat (Àrea de Sostenibilitat i Medi Ambient) i l'INS Provençana com a centre promotor.
-> 
-> **Resum de resultats del període [Data inici - Data fi]**  
-> Després de tres mesos de prova pilot al barri de **[Nom del barri]**, el registre d'envasos reutilitzables utilitzats als comerços adherits ha passat de **[valor inicial]** a **[valor final]** a la setmana, fet que suposa una variació del **[percentatge]%**. Pel que fa a les consultes de dubtes sobre reciclatge a l'aplicació, s'han registrat **[número]** cerques mensuals.  
-> 
-> D'altra banda, segons les dades públiques de recollida municipal, la fracció resta a la zona d'estudi ha passat de **[tones inicials]** a **[tones finals]** (una variació del **[percentatge]%**). Aquestes dades s'han obtingut mitjançant **[mètode: recompte de logs anònims de l'app / portal de dades obertes de l'AMB]**.
-> 
-> **Valoració de limitacions i objectius no assolits**  
-> Els resultats s'han de valorar tenint en compte **[limitació: per exemple, que la mostra de comerços participants encara és reduïda respecte al total del barri o l'estacionalitat del consum]**. En l'indicador de **[nom de l'indicador no assolit, si s'escau]**, no s'ha arribat a l'objectiu fixat del **[valor objectiu]** a causa de **[motiu real detectat, ex. baixa participació en franges horàries de tarda]**. Per al següent trimestre, ajustarem l'acció mitjançant **[proposta de millora]**.
-> 
-> **Verificació i control de qualitat de les dades**  
-> Per evitar errors o manipulacions, l'equip de desenvolupament de **DAWBIO1** s'encarregarà de validar la integritat dels registres informàtics de l'aplicació, mentre que un representant de les **associacions de comerciants / tutoria del projecte** contrastarà les dades amb les estadístiques oficials publicades per l'Ajuntament de L'Hospitalet abans de fer públic l'informe.
+> ### Informe trimestral de seguiment: Recollida Selectiva a L'Hospitalet
+>
+> * **Què i quan es publica:** Es publicarà **trimestralment** (al tancament de cada prova pilot) l'evolució dels envasos reutilitzats, el compliment comercial, les consultes al cercador de l'app i les tones de fracció resta del barri.
+> * **Destinataris:** Veïnat i persones usuàries (dins l'apartat de transparència de l'app), comerços i mercats participants, associacions de veïns, l'Ajuntament de L'Hospitalet (Àrea de Medi Ambient) i l'INS Provençana.
+> * **Resultats del període [Data inici - Data fi]:** Després de tres mesos de prova al barri de **[Nom del barri]**, els envasos evitats han passat de **[valor inicial]** a **[valor final]** per setmana (variació del **[%]%**), i s'han registrat **[número]** consultes mensuals al cercador. Segons dades municipals, la fracció resta ha passat de **[tones inicials]** a **[tones finals]** (**[%]%**). Dades obtingudes mitjançant **[mètode: logs anònims de l'app / portal AMB]**.
+> * **Limitacions i objectius no assolits:** Cal valorar aquestes xifres tenint en compte **[limitació: ex. mostra reduïda de comerços o estacionalitat]**. En l'indicador **[nom]**, no s'ha assolit l'objectiu de **[valor objectiu]** per **[motiu real: ex. dificultat d'ús en hores punta]**, fet que corregirem el pròxim trimestre mitjançant **[millora]**.
+> * **Verificació de les dades:** L'equip de desenvolupament de **DAWBIO1** validarà la integritat tècnica dels logs de l'aplicació, mentre que un representant de les **associacions de comerciants / tutoria del projecte** contrastarà les xifres amb les dades oficials de l'Ajuntament abans de publicar-les.
 
 ---
 
 ## 5. Relació dels estàndards de sostenibilitat amb el projecte
 
-| Estàndard | S'aplicaria directament al nostre projecte? | Ens pot servir d'orientació? Com? (Justificació) |
+| Estàndard | S'aplicaria directament? | Ens pot servir d'orientació? Com? (Justificació) |
 | :--- | :--- | :--- |
-| **GRI** *(Global Reporting Initiative)* | **No** | Tot i que és un estàndard pensat per a grans organitzacions i empreses que publiquen memòries de sostenibilitat complexes, **sí que ens orienta**. Ens serveix de guia per estructurar la nostra rendició de comptes: ens ensenya a triar només els temes realment rellevants per al barri (materialitat) i a presentar dades comparables (abans i després) sense maquillar els resultats negatius. |
-| **ESRS** *(European Sustainability Reporting Standards)* | **No** | Aquests estàndards europeus són obligatoris per a grans empreses sota la directiva CSRD, no per a un projecte educatiu o una aplicació local en fase pilot. Tanmateix, **ens orienten** a l'hora d'entendre el concepte de "doble materialitat": com afecta l'entorn urbà de L'Hospitalet al nostre projecte (riscos, manca d'infraestructura) i quin impacte ambiental positiu o negatiu genera la nostra app sobre el territori (especialment en l'estàndard temàtic **ESRS E5** sobre ús de recursos i economia circular). |
-| **ISO 14001** *(Sistemes de gestió ambiental)* | **No** | Certificar-se sota la norma ISO 14001 té un cost econòmic i burocràtic inviable per al nostre projecte acadèmic, i no tindria sentit afirmar que el complim formalment. Ara bé, **ens serveix molt d'orientació** per aplicar la metodologia de millora contínua (*Planificar-Fer-Verificar-Actuar* o cicle PDCA): fixem uns objectius de reducció de residus, mesurem amb indicadors si funcionen i corregim el rumb si la prova pilot falla. |
-| **ISO 26000** *(Responsabilitat social)* | **Encara no ho podem determinar** *(no és certificable)* | A diferència de l'ISO 14001, aquesta norma no és certificable, sinó una guia de recomanacions. Si el projecte arribés a escalar-se com a servei municipal real, la podríem adoptar com a marc de treball. De moment, **ens orienta directament** en la relació amb els grups d'interès (*stakeholders*): ens recorda que l'aplicació ha de ser inclusiva (fàcil d'utilitzar per a gent gran o persones amb bretxa digital als barris de L'Hospitalet) i respectuosa amb la privacitat de les dades veïnals. |
+| **GRI** | **No** | És un estàndard per a grans organitzacions, però **ens orienta** per estructurar la rendició de comptes: ens ajuda a triar només indicadors rellevants per al barri (materialitat) i presentar dades comparables amb honestedat. |
+| **ESRS** | **No** | Obligatoris per a grans empreses europees (directiva CSRD), no per a una app pilot educativa. Tot i això, **ens orienten** amb el concepte de doble materialitat i l'estàndard **ESRS E5** (economia circular i ús de recursos) per avaluar el nostre impacte ambiental real. |
+| **ISO 14001** | **No** | Certificar un Sistema de Gestió Ambiental té un cost inviable per al projecte i no podem afirmar que el complim. Però **ens orienta** per aplicar el cicle de millora contínua (*Planificar-Fer-Verificar-Actuar*): fixar objectius, mesurar i corregir errors de la prova pilot. |
+| **ISO 26000** | **Encara no ho podem determinar** *(no certificable)* | És una guia de recomanacions (no certificable) que podríem adoptar si el projecte escalés a servei municipal. Ara mateix **ens orienta** en el tracte amb els grups d'interès: ens recorda garantir l'accessibilitat de l'app per a gent gran o amb bretxa digital i protegir la privacitat veïnal. |
 
 ---
 
 ## 6. Fonts consultades
 
-* **Ajuntament de L'Hospitalet de Llobregat.** *Servei de recollida de residus i neteja viària / Portal de Dades Obertes.* Consultat per contextualitzar la problemàtica dels residus als barris del municipi. Disponible a: [https://www.l-h.cat/](https://www.l-h.cat/)
-* **Àrea Metropolitana de Barcelona (AMB).** *Dades de recollida selectiva municipal i prevenció de residus.* Consultat per identificar les unitats de mesura habituals (kg/hab/dia i percentatge de fracció resta). Disponible a: [https://www.amb.cat/](https://www.amb.cat/)
-* **Global Reporting Initiative (GRI).** *Estàndards GRI per a l'elaboració d'informes de sostenibilitat (GRI 306: Residus).* Disponible a: [https://www.globalreporting.org/](https://www.globalreporting.org/)
-* **EFRAG (European Financial Reporting Advisory Group).** *Estàndards Europeus d'Informació sobre Sostenibilitat (ESRS).* Disponible a: [https://www.efrag.org/](https://www.efrag.org/)
-* **Organització Internacional per a l'Estandardització (ISO).** *Informació general sobre la família ISO 14000 (Gestió Ambiental) i ISO 26000 (Responsabilitat Social).* Disponible a: [https://www.iso.org/](https://www.iso.org/)
+* **Ajuntament de L'Hospitalet de Llobregat.** *Portal de Dades Obertes i gestió de residus.* Disponible a: <https://www.l-h.cat/>
+* **Àrea Metropolitana de Barcelona (AMB).** *Dades de recollida selectiva municipal.* Disponible a: <https://www.amb.cat/>
+* **Global Reporting Initiative (GRI).** *Estàndards GRI (GRI 306: Residus).* Disponible a: <https://www.globalreporting.org/>
+* **EFRAG.** *Estàndards Europeus d'Informació sobre Sostenibilitat (ESRS).* Disponible a: <https://www.efrag.org/>
+* **ISO.** *Família ISO 14000 (Gestió Ambiental) i ISO 26000 (Responsabilitat Social).* Disponible a: <https://www.iso.org/>
