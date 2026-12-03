@@ -3,7 +3,7 @@
 **Mòdul:** 1708 - Sostenibilitat aplicada als sectors productius | **Grup:** DAWBIO1  
 **Títol del projecte:** **L'H Recicla** — Cap a uns barris més nets i sostenibles a L'Hospitalet  
 **Durada prevista:** 4 minuts 15 segons (dins del rang de 3 a 5 minuts).  
-**Enllaç a la presentació ():** 
+**Enllaç a la presentació (https://canva.link/rk4dbebujc9t8iy):** 
 **Enllaç al vídeo ():** `
 
 ---
